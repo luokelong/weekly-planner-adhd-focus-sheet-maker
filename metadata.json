@@ -1,0 +1,8 @@
+{
+  "name": "Weekly Planner & ADHD Focus Sheet Maker",
+  "description": "Create custom 100% vector printable weekly planners and ADHD focus sheets with automatic 7-day date calculation, dynamic sidebar modules, and US Letter or A4 PDF export.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
