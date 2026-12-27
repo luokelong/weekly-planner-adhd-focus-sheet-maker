@@ -1,3 +1,5 @@
+> This project is a branch tool of **[Print-Ready Tools: Turn Any Idea Into a Form-based Vector PDF Generator](https://printreadytool.com/)**. Visit [https://printreadytool.com/](https://printreadytool.com/) to explore more Form-based and Vector-based PDF Generators.
+
 # Weekly Planner & ADHD Focus Sheet Maker
 
 Design and print custom, razor-sharp weekly planner pages in seconds—right from your browser. **Weekly Planner & ADHD Focus Sheet Maker** automatically calculates all seven exact calendar dates across month and year boundaries, lets you switch between classic weekly schedules, 6 AM–10 PM hourly time-blocking, and ADHD-friendly focus sheets, and dynamically balances your page layout as you toggle optional sidebar trackers.
